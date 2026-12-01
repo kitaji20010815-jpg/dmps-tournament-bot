@@ -1439,6 +1439,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "5ebXK": {
+      "id": "5ebXK",
+      "url": "https://tonamel.com/competition/5ebXK",
+      "title": "【公認】すみリン杯vol.72",
+      "date": "2026-12-08",
+      "time": "21:10",
+      "startAt": "2026-12-08T21:10:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
