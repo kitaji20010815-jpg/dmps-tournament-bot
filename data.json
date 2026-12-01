@@ -1138,7 +1138,7 @@
       "official": true,
       "regulation": "ND",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "7mWoH": {
       "id": "7mWoH",
