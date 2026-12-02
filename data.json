@@ -1234,7 +1234,7 @@
       "official": true,
       "regulation": "ND",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "0p7KI": {
       "id": "0p7KI",
