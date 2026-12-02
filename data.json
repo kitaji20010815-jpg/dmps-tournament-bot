@@ -1451,6 +1451,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "cImkS": {
+      "id": "cImkS",
+      "url": "https://tonamel.com/competition/cImkS",
+      "title": "ピカ杯のイベント",
+      "date": "2026-12-09",
+      "time": "05:00",
+      "startAt": "2026-12-09T05:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
