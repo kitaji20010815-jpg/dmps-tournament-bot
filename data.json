@@ -1487,6 +1487,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "PR3dR": {
+      "id": "PR3dR",
+      "url": "https://tonamel.com/competition/PR3dR",
+      "title": "【非公認】第7回賽天杯",
+      "date": "2026-12-13",
+      "time": "20:10",
+      "startAt": "2026-12-13T20:10:00+09:00",
+      "official": false,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
