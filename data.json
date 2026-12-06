@@ -1294,7 +1294,7 @@
       "official": true,
       "regulation": "AD",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "imLW8": {
       "id": "imLW8",
