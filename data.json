@@ -1437,7 +1437,7 @@
       "startAt": "2026-12-07T21:10:00+09:00",
       "official": true,
       "regulation": "ND",
-      "remindedDay": false,
+      "remindedDay": true,
       "remindedHour": false
     },
     "5ebXK": {
