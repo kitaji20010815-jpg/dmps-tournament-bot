@@ -1174,7 +1174,7 @@
       "official": true,
       "regulation": "ND",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "wp5I7": {
       "id": "wp5I7",
