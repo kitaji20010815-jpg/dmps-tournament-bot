@@ -1246,7 +1246,7 @@
       "official": true,
       "regulation": "ND",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "fzik3": {
       "id": "fzik3",
