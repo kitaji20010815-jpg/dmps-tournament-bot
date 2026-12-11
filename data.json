@@ -1499,6 +1499,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "aczBP": {
+      "id": "aczBP",
+      "url": "https://tonamel.com/competition/aczBP",
+      "title": "明装オクト杯　#3",
+      "date": "2026-12-12",
+      "time": "20:30",
+      "startAt": "2026-12-12T20:30:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
