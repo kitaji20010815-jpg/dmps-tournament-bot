@@ -1305,7 +1305,7 @@
       "startAt": "2026-12-11T21:10:00+09:00",
       "official": true,
       "regulation": "ND",
-      "remindedDay": false,
+      "remindedDay": true,
       "remindedHour": false
     },
     "Pxp1O": {
