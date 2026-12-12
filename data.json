@@ -1511,6 +1511,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "p6Xfu": {
+      "id": "p6Xfu",
+      "url": "https://tonamel.com/competition/p6Xfu",
+      "title": "第６回　Shimezi研究所Cup",
+      "date": "2026-12-20",
+      "time": "22:00",
+      "startAt": "2026-12-20T22:00:00+09:00",
+      "official": false,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
