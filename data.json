@@ -1258,7 +1258,7 @@
       "official": true,
       "regulation": "SP",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "r6Xrn": {
       "id": "r6Xrn",
