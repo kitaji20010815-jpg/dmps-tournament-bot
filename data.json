@@ -1523,6 +1523,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "JpyTv": {
+      "id": "JpyTv",
+      "url": "https://tonamel.com/competition/JpyTv",
+      "title": "［公認］鹿刺し杯Vol.151(ND)",
+      "date": "2027-01-20",
+      "time": "21:00",
+      "startAt": "2027-01-20T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
