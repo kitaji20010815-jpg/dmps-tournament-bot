@@ -1535,6 +1535,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "yYWVu": {
+      "id": "yYWVu",
+      "url": "https://tonamel.com/competition/yYWVu",
+      "title": "第49回 MN杯【スタートチャージ5/勝利リュウセイ禁止ほか独自制限あり】",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "startAt": "2026-12-19T21:00:00+09:00",
+      "official": true,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
