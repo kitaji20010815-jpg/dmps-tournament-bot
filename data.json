@@ -1114,7 +1114,7 @@
       "official": true,
       "regulation": "ND",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "u0v5W": {
       "id": "u0v5W",
