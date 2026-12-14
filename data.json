@@ -1113,7 +1113,7 @@
       "startAt": "2026-12-14T21:00:00+09:00",
       "official": true,
       "regulation": "ND",
-      "remindedDay": false,
+      "remindedDay": true,
       "remindedHour": false
     },
     "u0v5W": {
