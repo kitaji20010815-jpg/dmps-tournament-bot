@@ -1559,6 +1559,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "9ro0N": {
+      "id": "9ro0N",
+      "url": "https://tonamel.com/competition/9ro0N",
+      "title": "第113回フライゲン杯",
+      "date": "2027-01-02",
+      "time": "21:00",
+      "startAt": "2027-01-02T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
