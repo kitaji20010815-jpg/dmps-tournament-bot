@@ -1583,6 +1583,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "NVpVY": {
+      "id": "NVpVY",
+      "url": "https://tonamel.com/competition/NVpVY",
+      "title": "magi高田馬場店 デュエプレ新弾交流会",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "startAt": "2026-12-19T17:00:00+09:00",
+      "official": false,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
