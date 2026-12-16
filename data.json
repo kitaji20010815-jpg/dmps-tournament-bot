@@ -1595,6 +1595,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "PMqcT": {
+      "id": "PMqcT",
+      "url": "https://tonamel.com/competition/PMqcT",
+      "title": "スタートチャージ10ハイランダー杯",
+      "date": "2026-12-25",
+      "time": "22:00",
+      "startAt": "2026-12-25T22:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
