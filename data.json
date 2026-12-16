@@ -1318,7 +1318,7 @@
       "official": true,
       "regulation": "AD",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "7iDLX": {
       "id": "7iDLX",
