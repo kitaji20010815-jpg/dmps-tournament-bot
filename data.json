@@ -1571,6 +1571,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "lc7fV": {
+      "id": "lc7fV",
+      "url": "https://tonamel.com/competition/lc7fV",
+      "title": "スタートダッシュ杯 【10】",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "startAt": "2026-12-17T21:00:00+09:00",
+      "official": false,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
