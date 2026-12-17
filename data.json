@@ -1607,6 +1607,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "bI5Zl": {
+      "id": "bI5Zl",
+      "url": "https://tonamel.com/competition/bI5Zl",
+      "title": "第114回フライゲン杯",
+      "date": "2027-01-05",
+      "time": "21:00",
+      "startAt": "2027-01-05T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
