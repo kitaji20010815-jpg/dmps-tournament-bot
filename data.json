@@ -1619,6 +1619,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "VPSAI": {
+      "id": "VPSAI",
+      "url": "https://tonamel.com/competition/VPSAI",
+      "title": "【公認】宇都宮MAGICA杯",
+      "date": "2027-01-06",
+      "time": "21:00",
+      "startAt": "2027-01-06T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
