@@ -1643,6 +1643,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "OA6Uj": {
+      "id": "OA6Uj",
+      "url": "https://tonamel.com/competition/OA6Uj",
+      "title": "【公認】宇都宮MAGICA杯",
+      "date": "2027-01-13",
+      "time": "21:00",
+      "startAt": "2027-01-13T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
