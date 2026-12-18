@@ -1691,6 +1691,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "woh6f": {
+      "id": "woh6f",
+      "url": "https://tonamel.com/competition/woh6f",
+      "title": "第115回フライゲン杯",
+      "date": "2027-01-22",
+      "time": "21:00",
+      "startAt": "2027-01-22T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
