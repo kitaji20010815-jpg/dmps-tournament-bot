@@ -1703,6 +1703,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "FvWo2": {
+      "id": "FvWo2",
+      "url": "https://tonamel.com/competition/FvWo2",
+      "title": "【公認】REIGN DMPS VERTEX CUP 2027 Spring vol.3",
+      "date": "2027-01-25",
+      "time": "21:00",
+      "startAt": "2027-01-25T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
