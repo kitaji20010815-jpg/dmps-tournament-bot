@@ -1655,6 +1655,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "PU8ks": {
+      "id": "PU8ks",
+      "url": "https://tonamel.com/competition/PU8ks",
+      "title": "【公認】すみリン杯vol.73",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "startAt": "2027-01-14T21:10:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
