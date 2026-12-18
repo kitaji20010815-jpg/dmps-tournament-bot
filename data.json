@@ -1679,6 +1679,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "9a8fz": {
+      "id": "9a8fz",
+      "url": "https://tonamel.com/competition/9a8fz",
+      "title": "【公認】すみリン杯vol.74",
+      "date": "2027-01-18",
+      "time": "21:10",
+      "startAt": "2027-01-18T21:10:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
