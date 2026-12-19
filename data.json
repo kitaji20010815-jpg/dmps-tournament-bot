@@ -1715,6 +1715,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "YHDay": {
+      "id": "YHDay",
+      "url": "https://tonamel.com/competition/YHDay",
+      "title": "［公認］鹿刺し杯Vol.152(ND)",
+      "date": "2027-01-27",
+      "time": "21:00",
+      "startAt": "2027-01-27T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
