@@ -1545,7 +1545,7 @@
       "startAt": "2026-12-19T21:00:00+09:00",
       "official": true,
       "regulation": null,
-      "remindedDay": false,
+      "remindedDay": true,
       "remindedHour": false
     },
     "R0kVH": {
