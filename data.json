@@ -1727,6 +1727,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "u1r1o": {
+      "id": "u1r1o",
+      "url": "https://tonamel.com/competition/u1r1o",
+      "title": "(12/26)裏デッキビルド杯#28",
+      "date": "2026-12-26",
+      "time": "20:30",
+      "startAt": "2026-12-26T20:30:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
