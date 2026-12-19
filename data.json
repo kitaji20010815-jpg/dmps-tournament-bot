@@ -1546,7 +1546,7 @@
       "official": true,
       "regulation": null,
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "R0kVH": {
       "id": "R0kVH",
