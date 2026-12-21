@@ -1739,6 +1739,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "kia9H": {
+      "id": "kia9H",
+      "url": "https://tonamel.com/competition/kia9H",
+      "title": "【DMPS公認大会】ZweiLance CUP -New Division-",
+      "date": "2027-01-07",
+      "time": "21:00",
+      "startAt": "2027-01-07T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
