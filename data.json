@@ -1751,6 +1751,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "31fTv": {
+      "id": "31fTv",
+      "url": "https://tonamel.com/competition/31fTv",
+      "title": "【DMPS公認大会】ZweiLance CUP -New Division-",
+      "date": "2027-01-21",
+      "time": "21:00",
+      "startAt": "2027-01-21T21:00:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
