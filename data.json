@@ -1763,6 +1763,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "4A8aQ": {
+      "id": "4A8aQ",
+      "url": "https://tonamel.com/competition/4A8aQ",
+      "title": "LEGEND OF PLAY´S 2027 発売記念交流会 with EMBERZ",
+      "date": "2026-12-28",
+      "time": "17:30",
+      "startAt": "2026-12-28T17:30:00+09:00",
+      "official": false,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
