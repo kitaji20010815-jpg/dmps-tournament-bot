@@ -1787,6 +1787,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "ezMuE": {
+      "id": "ezMuE",
+      "url": "https://tonamel.com/competition/ezMuE",
+      "title": "13:30~ ジムバ",
+      "date": "2026-12-29",
+      "time": "15:00",
+      "startAt": "2026-12-29T15:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
