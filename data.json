@@ -1811,6 +1811,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "BiVma": {
+      "id": "BiVma",
+      "url": "https://tonamel.com/competition/BiVma",
+      "title": "【DMPS公認大会／ND個人戦】CITRUS CS with 堀江ありす 6th",
+      "date": "2027-01-08",
+      "time": "21:10",
+      "startAt": "2027-01-08T21:10:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
