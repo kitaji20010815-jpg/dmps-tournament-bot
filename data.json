@@ -1799,6 +1799,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "IY5V8": {
+      "id": "IY5V8",
+      "url": "https://tonamel.com/competition/IY5V8",
+      "title": "【DMPS公認大会／ND個人戦】CITRUS CS",
+      "date": "2027-01-01",
+      "time": "21:10",
+      "startAt": "2027-01-01T21:10:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
