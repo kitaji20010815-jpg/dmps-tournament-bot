@@ -1847,6 +1847,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "Ef848": {
+      "id": "Ef848",
+      "url": "https://tonamel.com/competition/Ef848",
+      "title": "【非公認】第8回賽天杯",
+      "date": "2026-12-27",
+      "time": "20:10",
+      "startAt": "2026-12-27T20:10:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
