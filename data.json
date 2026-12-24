@@ -1859,6 +1859,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "Q7lll": {
+      "id": "Q7lll",
+      "url": "https://tonamel.com/competition/Q7lll",
+      "title": "【DMPS公認大会／AD個人戦】じぇ〜のAD杯 27.1.11昼の部",
+      "date": "2027-01-11",
+      "time": "13:00",
+      "startAt": "2027-01-11T13:00:00+09:00",
+      "official": true,
+      "regulation": "AD",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
