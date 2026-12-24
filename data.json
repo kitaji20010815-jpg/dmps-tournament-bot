@@ -1835,6 +1835,18 @@
       "regulation": "SP",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "eiT3r": {
+      "id": "eiT3r",
+      "url": "https://tonamel.com/competition/eiT3r",
+      "title": "第1次 あるを杯",
+      "date": "2026-12-26",
+      "time": "22:00",
+      "startAt": "2026-12-26T22:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
