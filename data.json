@@ -1823,6 +1823,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "Ig1KH": {
+      "id": "Ig1KH",
+      "url": "https://tonamel.com/competition/Ig1KH",
+      "title": "【公認大会・SR以上禁止】ミノバトCUP～Under VR Match～#83",
+      "date": "2027-01-09",
+      "time": "21:00",
+      "startAt": "2027-01-09T21:00:00+09:00",
+      "official": true,
+      "regulation": "SP",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
