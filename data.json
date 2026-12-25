@@ -1871,6 +1871,18 @@
       "regulation": "AD",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "ZQabK": {
+      "id": "ZQabK",
+      "url": "https://tonamel.com/competition/ZQabK",
+      "title": "【DMPS公認大会／AD個人戦】じぇ〜のAD杯 27.1.11夜の部",
+      "date": "2027-01-11",
+      "time": "18:00",
+      "startAt": "2027-01-11T18:00:00+09:00",
+      "official": true,
+      "regulation": "AD",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
