@@ -1883,6 +1883,18 @@
       "regulation": "AD",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "Ik4bQ": {
+      "id": "Ik4bQ",
+      "url": "https://tonamel.com/competition/Ik4bQ",
+      "title": "【公認大会】Go1d杯",
+      "date": "2027-01-12",
+      "time": "21:05",
+      "startAt": "2027-01-12T21:05:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
