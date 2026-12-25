@@ -1895,6 +1895,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "YBGg4": {
+      "id": "YBGg4",
+      "url": "https://tonamel.com/competition/YBGg4",
+      "title": "【DMPS公認大会／ND個人戦】CITRUS CS with 堀江ありす 7th",
+      "date": "2027-01-19",
+      "time": "21:10",
+      "startAt": "2027-01-19T21:10:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
