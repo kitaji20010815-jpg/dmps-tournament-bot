@@ -1907,6 +1907,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "VgALt": {
+      "id": "VgALt",
+      "url": "https://tonamel.com/competition/VgALt",
+      "title": "【公認大会・SR以上禁止】ミノバトCUP～Under VR Match～#84",
+      "date": "2027-01-24",
+      "time": "21:00",
+      "startAt": "2027-01-24T21:00:00+09:00",
+      "official": true,
+      "regulation": "SP",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
