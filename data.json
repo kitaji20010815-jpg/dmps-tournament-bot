@@ -1919,6 +1919,18 @@
       "regulation": "SP",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "5gS2s": {
+      "id": "5gS2s",
+      "url": "https://tonamel.com/competition/5gS2s",
+      "title": "第2回 年忘れ！ジジイ杯",
+      "date": "2026-12-31",
+      "time": "12:00",
+      "startAt": "2026-12-31T12:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
