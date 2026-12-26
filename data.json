@@ -1943,6 +1943,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "orzdY": {
+      "id": "orzdY",
+      "url": "https://tonamel.com/competition/orzdY",
+      "title": "レジェンダリーディビジョン 3弾環境杯",
+      "date": "2027-01-04",
+      "time": "21:00",
+      "startAt": "2027-01-04T21:00:00+09:00",
+      "official": false,
+      "regulation": "SP",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
