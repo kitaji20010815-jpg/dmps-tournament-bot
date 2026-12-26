@@ -1931,6 +1931,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "DIyzW": {
+      "id": "DIyzW",
+      "url": "https://tonamel.com/competition/DIyzW",
+      "title": "第1回エベレストカップ",
+      "date": "2027-01-03",
+      "time": "21:00",
+      "startAt": "2027-01-03T21:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
