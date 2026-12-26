@@ -1330,7 +1330,7 @@
       "official": true,
       "regulation": "ND",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "n76BS": {
       "id": "n76BS",
