@@ -1270,7 +1270,7 @@
       "official": true,
       "regulation": "SP",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "tNLu1": {
       "id": "tNLu1",
