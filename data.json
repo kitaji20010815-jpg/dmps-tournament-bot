@@ -1967,6 +1967,18 @@
       "regulation": "ND",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "bk0VO": {
+      "id": "bk0VO",
+      "url": "https://tonamel.com/competition/bk0VO",
+      "title": "【非公認】第9回賽天杯",
+      "date": "2026-12-29",
+      "time": "20:10",
+      "startAt": "2026-12-29T20:10:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
