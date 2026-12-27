@@ -1955,6 +1955,18 @@
       "regulation": "SP",
       "remindedDay": false,
       "remindedHour": false
+    },
+    "EUvpI": {
+      "id": "EUvpI",
+      "url": "https://tonamel.com/competition/EUvpI",
+      "title": "【公認大会】Go1d杯",
+      "date": "2027-01-26",
+      "time": "21:05",
+      "startAt": "2027-01-26T21:05:00+09:00",
+      "official": true,
+      "regulation": "ND",
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
