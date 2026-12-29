@@ -1991,6 +1991,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "gd1bZ": {
+      "id": "gd1bZ",
+      "url": "https://tonamel.com/competition/gd1bZ",
+      "title": "文教堂函館昭和店のイベント",
+      "date": "2026-12-29",
+      "time": "14:00",
+      "startAt": "2026-12-29T14:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
