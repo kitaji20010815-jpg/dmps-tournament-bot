@@ -2015,6 +2015,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "TWePl": {
+      "id": "TWePl",
+      "url": "https://tonamel.com/competition/TWePl",
+      "title": "スケトウダラのデュエプレ版クラシック05大会",
+      "date": "2027-01-04",
+      "time": "21:30",
+      "startAt": "2027-01-04T21:30:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
