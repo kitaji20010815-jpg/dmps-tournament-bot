@@ -1197,7 +1197,7 @@
       "startAt": "2026-12-29T21:05:00+09:00",
       "official": true,
       "regulation": "ND",
-      "remindedDay": false,
+      "remindedDay": true,
       "remindedHour": false
     },
     "dlaUP": {
