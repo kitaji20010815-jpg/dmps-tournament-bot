@@ -2003,6 +2003,18 @@
       "regulation": null,
       "remindedDay": false,
       "remindedHour": false
+    },
+    "bTmEK": {
+      "id": "bTmEK",
+      "url": "https://tonamel.com/competition/bTmEK",
+      "title": "第７回　Shimezi研究所Cup《Legendary Division》",
+      "date": "2027-01-03",
+      "time": "21:00",
+      "startAt": "2027-01-03T21:00:00+09:00",
+      "official": false,
+      "regulation": null,
+      "remindedDay": false,
+      "remindedHour": false
     }
   }
 }
