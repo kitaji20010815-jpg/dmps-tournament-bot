@@ -1810,7 +1810,7 @@
       "official": true,
       "regulation": "ND",
       "remindedDay": true,
-      "remindedHour": false
+      "remindedHour": true
     },
     "BiVma": {
       "id": "BiVma",
