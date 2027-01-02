@@ -1569,7 +1569,7 @@
       "startAt": "2027-01-02T21:00:00+09:00",
       "official": true,
       "regulation": "ND",
-      "remindedDay": false,
+      "remindedDay": true,
       "remindedHour": false
     },
     "lc7fV": {
